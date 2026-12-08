@@ -20,5 +20,5 @@ pkgs.buildGoModule rec {
   # workaround: src is a mandatory argument
   inherit src;
 
-  vendorHash = "sha256-gmteRF0NEirs/spyBjBFNt3fPB0xSHERjfICUB8GvWk=";
+  vendorHash = "sha256-4eDRN4q0Mc8MOfld+nFibUJnAqdM4a/ff91Ex9bDWyc=";
 }

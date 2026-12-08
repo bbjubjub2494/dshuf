@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	github.com/alecthomas/kong v1.17.0
 	github.com/drand/drand v1.5.11
-	github.com/zeebo/blake3 v0.2.4
+	github.com/zeebo/blake3 v0.3.0
 )
 
 require (
