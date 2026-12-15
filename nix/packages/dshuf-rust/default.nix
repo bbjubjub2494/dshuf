@@ -14,7 +14,7 @@ pkgs.rustPlatform.buildRustPackage {
   ];
   sourceRoot = "rust";
 
-  cargoHash = "sha256-38Y/qPLPP6xfmXtt4kVtU7oppPI6F45vW7Xn8JhzUkk=";
+  cargoHash = "sha256-m6pUaJvRufIsS9LqGMOMCHDN4CVYF7btHBtZ+W50H4k=";
 
   buildInputs = [
     pkgs.openssl.dev
